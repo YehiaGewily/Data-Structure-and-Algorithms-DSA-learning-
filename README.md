@@ -4,7 +4,7 @@ Welcome to my personal collection of Data Structures and Algorithms implementati
 
 This repository documents my journey in mastering DSA concepts using C++. I've implemented various data structures and algorithms from scratch to understand their inner workings, time complexities, and edge cases.
 
-## 📚 Topics Covered
+## Topics Covered
 
 I have explored and implemented the following topics:
 
@@ -17,13 +17,13 @@ I have explored and implemented the following topics:
 - **Recursion**: Solving problems using recursive logic.
 - **Searching & Sorting**: Binary search, Merge sort, Quick sort, etc.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Language**: C++
 - **Focus**: Efficiency, Code Cleanliness, and Deep Understanding.
 
-## 📝 Author
+##  Author
 
-**Yehya** - *Aspiring Software Engineer*
+**Yehia Gewily** - *Aspiring Software Engineer*
 
 Feel free to explore the code! I've added detailed comments to explain my thought process and the logic behind each implementation.
