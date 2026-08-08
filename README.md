@@ -1,6 +1,6 @@
 # Data Structures and Algorithms Journey
 
-Welcome to my personal collection of Data Structures and Algorithms implementations! 🚀
+Welcome to my personal collection of Data Structures and Algorithms implementations!
 
 This repository documents my journey in mastering DSA concepts using C++. I've implemented various data structures and algorithms from scratch to understand their inner workings, time complexities, and edge cases.
 
